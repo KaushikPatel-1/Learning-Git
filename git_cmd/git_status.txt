@@ -1,0 +1,5 @@
+1  very imp:
+2  
+3  it is to check the current status of repository,
+   such as it show which file have been 
+4  modified ,create ,deleted, staged or r still untrack 

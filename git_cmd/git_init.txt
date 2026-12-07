@@ -1,0 +1,3 @@
+git init is used to initialize a new Git repository in a folder.
+
+Simple meaning: It starts Git tracking for your project folder.

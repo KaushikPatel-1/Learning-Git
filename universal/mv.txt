@@ -1,0 +1,2 @@
+1  used to rename the file
+2  ex :mv oldname newname
